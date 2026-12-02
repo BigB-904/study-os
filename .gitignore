@@ -1,0 +1,10 @@
+target/
+*.class
+*.log
+.idea/
+.vscode/
+*.iml
+.DS_Store
+
+# Local database, AES key and saved credentials (created at run time)
+studyos_data/
